@@ -27,6 +27,7 @@ mdns = {{ 'true' if entry.mdns|default('0') == '1' else 'false' }}
 mdns_services = [{% for service in entry.mdns_services.split(',') %}"{{ service }}"{% if not loop.last %}, {% endif %}{% endfor %}]
 {%       endif %}
 ssdp = {{ 'true' if entry.ssdp|default('0') == '1' else 'false' }}
+ssdp_keep_source = {{ 'true' if entry.ssdp_keep_source|default('0') == '1' else 'false' }}
 dial = {{ 'true' if entry.dial|default('0') == '1' else 'false' }}
 wsd = {{ 'true' if entry.wsd|default('0') == '1' else 'false' }}
 wsd_proxy = {{ 'true' if entry.wsd_proxy|default('0') == '1' else 'false' }}

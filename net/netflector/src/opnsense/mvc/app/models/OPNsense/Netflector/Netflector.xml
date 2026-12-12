@@ -98,8 +98,19 @@
                             </addFields>
                             <ValidationMessage>The DIAL proxy needs SSDP enabled.</ValidationMessage>
                         </check001>
+                        <check002>
+                            <type>DependConstraint</type>
+                            <addFields>
+                                <field1>ssdp_keep_source</field1>
+                            </addFields>
+                            <ValidationMessage>Keeping the device's address needs SSDP enabled.</ValidationMessage>
+                        </check002>
                     </Constraints>
                 </ssdp>
+                <ssdp_keep_source type="BooleanField">
+                    <Default>0</Default>
+                    <Required>Y</Required>
+                </ssdp_keep_source>
                 <dial type="BooleanField">
                     <Default>0</Default>
                     <Required>Y</Required>

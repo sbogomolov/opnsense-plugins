@@ -68,6 +68,15 @@
         </grid_view>
     </field>
     <field>
+        <id>reflector.ssdp_keep_source</id>
+        <label>SSDP keep device address</label>
+        <type>checkbox</type>
+        <help>Relays SSDP from the device's own address instead of the firewall's, for apps that connect to the sender rather than the advertised URL, such as Roku's. Windows ignores SSDP from other subnets, so leave it off where Windows clients listen. Needs SSDP.</help>
+        <grid_view>
+            <formatter>boolean</formatter>
+        </grid_view>
+    </field>
+    <field>
         <id>reflector.dial</id>
         <label>DIAL</label>
         <type>checkbox</type>
