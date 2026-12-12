@@ -86,6 +86,15 @@
         </grid_view>
     </field>
     <field>
+        <id>reflector.wsd_proxy</id>
+        <label>WSD proxy</label>
+        <type>checkbox</type>
+        <help>Lists Samba and Windows computers in Windows Explorer's Network view. Needs WS-Discovery, and is IPv4-only.</help>
+        <grid_view>
+            <formatter>boolean</formatter>
+        </grid_view>
+    </field>
+    <field>
         <id>reflector.wol</id>
         <label>Wake-on-LAN</label>
         <type>checkbox</type>

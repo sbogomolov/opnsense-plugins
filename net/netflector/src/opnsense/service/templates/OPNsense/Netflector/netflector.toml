@@ -29,6 +29,7 @@ mdns_services = [{% for service in entry.mdns_services.split(',') %}"{{ service 
 ssdp = {{ 'true' if entry.ssdp|default('0') == '1' else 'false' }}
 dial = {{ 'true' if entry.dial|default('0') == '1' else 'false' }}
 wsd = {{ 'true' if entry.wsd|default('0') == '1' else 'false' }}
+wsd_proxy = {{ 'true' if entry.wsd_proxy|default('0') == '1' else 'false' }}
 {%       if entry.macs %}
 macs = [{% for mac in entry.macs.split(',') %}"{{ mac }}"{% if not loop.last %}, {% endif %}{% endfor %}]
 {%       endif %}

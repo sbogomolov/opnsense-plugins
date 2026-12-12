@@ -107,7 +107,20 @@
                 <wsd type="BooleanField">
                     <Default>0</Default>
                     <Required>Y</Required>
+                    <Constraints>
+                        <check001>
+                            <type>DependConstraint</type>
+                            <addFields>
+                                <field1>wsd_proxy</field1>
+                            </addFields>
+                            <ValidationMessage>The WSD proxy needs WS-Discovery enabled.</ValidationMessage>
+                        </check001>
+                    </Constraints>
                 </wsd>
+                <wsd_proxy type="BooleanField">
+                    <Default>0</Default>
+                    <Required>Y</Required>
+                </wsd_proxy>
                 <macs type="MacAddressField">
                     <AsList>Y</AsList>
                     <ValidationMessage>Enter one or more MAC addresses to scope this reflector to specific devices. Leave empty to reflect for the whole network.</ValidationMessage>
